@@ -1,0 +1,825 @@
+/* ======================================================== */
+/* GENERAL THEME RESET & LAYOUT DEFINITION                  */
+/* ======================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    background-color: #ffffff;
+    overflow-x: hidden;
+}
+
+.app-screen {
+    width: 100%;
+    min-height: 100vh;
+    display: block;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Page Transition Smooth Animation */
+.animate-fade {
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Screen Gradient Themes dari Mockup */
+.capture-screen-gradient {
+    background-color: #bcd6f8; /* Biru muda cerah */
+}
+
+.edit-screen-gradient {
+    background-color: #f7d6f7; /* Ungu/Pink pastel */
+}
+
+/* ======================================================== */
+/* RETRO WIN95 CLASSIC BUTTON STYLE                         */
+/* ======================================================== */
+.retro-classic-btn {
+    background-color: #cccccc;
+    color: #000000;
+    font-size: 1.4rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    padding: 10px 45px;
+    border: 4px solid #000000;
+    box-shadow: 5px 5px 0px #000000;
+    cursor: pointer;
+    outline: none;
+    transition: all 0.1s ease;
+}
+
+.retro-classic-btn:hover {
+    background-color: #dfdfdf;
+}
+
+.retro-classic-btn:active {
+    transform: translate(3px, 3px);
+    box-shadow: 2px 2px 0px #000000;
+}
+
+/* ======================================================== */
+/* 1. LANDING PAGE STYLE SYSTEM                             */
+/* ======================================================== */
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 8% 60px 8%;
+    background: linear-gradient(135deg, #fbc6ff 0%, #d8f5ff 50%, #e5ffd6 100%);
+    min-height: 75vh;
+}
+
+.hero-left-content {
+    max-width: 50%;
+}
+
+/* Brand Header Memory Byte */
+.brand-logo-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #2b2b2b;
+}
+
+.brand-sparkle {
+    color: #333;
+    font-size: 1.4rem;
+}
+
+.main-title-text {
+    font-size: 5.2rem;
+    font-weight: 400;
+    line-height: 1.05;
+    color: #333333;
+    margin: 25px 0 35px 0;
+}
+
+/* Right Illustration: Kamera Pink */
+.hero-right-illustration {
+    position: relative;
+    width: 45%;
+    display: flex;
+    justify-content: center;
+}
+
+.fluid-background-shapes {
+    position: relative;
+    width: 320px;
+    height: 240px;
+}
+
+.pink-camera-sticker {
+    position: absolute;
+    width: 260px;
+    height: 185px;
+    background-color: #f7a3b3;
+    border: 5px solid #3d262a;
+    border-radius: 28px;
+    z-index: 5;
+    box-shadow: 0 10px 0px rgba(0,0,0,0.05);
+}
+
+.sticker-lens-inner {
+    position: absolute;
+    width: 105px;
+    height: 105px;
+    background: #ffffff;
+    border: 5px solid #3d262a;
+    border-radius: 50%;
+    top: 52%;
+    left: 50%;
+    transform: translate(-50%, -45%);
+}
+
+.sticker-lens-inner::after {
+    content: '';
+    position: absolute;
+    width: 75px;
+    height: 75px;
+    background: #473236;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.sticker-flash-light {
+    position: absolute;
+    width: 45px;
+    height: 24px;
+    background: #ffffff;
+    border: 5px solid #3d262a;
+    border-radius: 8px;
+    top: 18px;
+    right: 30px;
+}
+
+.heart-bubble-3d {
+    position: absolute;
+    top: -20px;
+    right: -10px;
+    font-size: 3.5rem;
+    z-index: 6;
+}
+
+.decorative-wave-lines {
+    position: absolute;
+    width: 110%;
+    height: 110%;
+    border: 2px dashed rgba(0,0,0,0.15);
+    border-radius: 50%;
+    top: -5%;
+    left: -5%;
+    z-index: 1;
+}
+
+/* Banner Split Info Section */
+.promo-banner-split {
+    display: flex;
+    align-items: center;
+    padding: 100px 10%;
+    gap: 60px;
+    background: #ffffff;
+}
+
+.promo-text-side {
+    flex: 1;
+}
+
+.promo-text-side h2 {
+    font-size: 2.8rem;
+    color: #222;
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.promo-text-side p {
+    font-size: 1.05rem;
+    color: #666;
+    line-height: 1.7;
+}
+
+.promo-image-side {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.oval-frame-avatar {
+    position: relative;
+    width: 360px;
+    height: 360px;
+    background: #f06292;
+    border-radius: 42% 58% 70% 30% / 45% 45% 55% 55%;
+    overflow: hidden;
+}
+
+.oval-frame-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cloud-floating-sticker {
+    position: absolute;
+    top: 30px;
+    left: 10px;
+    font-size: 3rem;
+}
+
+.heart-badge-bottom {
+    position: absolute;
+    bottom: 30px;
+    right: 40px;
+    font-size: 2.5rem;
+}
+
+/* How To Section Tutorial */
+.how-to-section {
+    background-color: #f6dbff;
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.section-heading-title {
+    font-size: 3.2rem;
+    font-weight: 400;
+    color: #2b2b2b;
+    margin-bottom: 50px;
+}
+
+.how-to-cards-grid {
+    display: flex;
+    gap: 35px;
+    justify-content: center;
+}
+
+.feature-step-card {
+    flex: 1;
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 24px;
+    text-align: left;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+}
+
+.card-preview-window {
+    width: 100%;
+    height: 180px;
+    background: #fcf6ff;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-preview-window img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mini-tag-badge {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(255,255,255,0.85);
+    padding: 4px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.countdown-overlay-badge {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background: #f06292;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.mock-strip-miniature {
+    width: 50px;
+    background: #ffd6f5;
+    padding: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.mini-box-pic {
+    width: 100%;
+    height: 35px;
+    background: #ffffff;
+}
+
+.feature-step-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+    color: #222;
+}
+
+.feature-step-card p {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* User Reviews Section Layout */
+.user-reviews-section {
+    padding: 100px 8%;
+    display: flex;
+    gap: 60px;
+    background: #ffffff;
+}
+
+.reviews-header-block {
+    width: 25%;
+}
+
+.vertical-title {
+    font-size: 4rem;
+    line-height: 1.1;
+    font-weight: 400;
+    color: #222;
+}
+
+.giant-chat-heart-icon {
+    font-size: 6rem;
+    margin-top: 40px;
+}
+
+.reviews-stack-container {
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.testimonial-bubble {
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.testimonial-bubble h3 {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+    color: #111;
+}
+
+.testimonial-bubble p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #333;
+}
+
+.lime-green-card { background-color: #e2fcd5; }
+.soft-pink-card { background-color: #fcd5fc; }
+.electric-blue-card { background-color: #d5effc; }
+
+/* Footer / Contact Style */
+.footer-contact-block {
+    padding: 100px 8%;
+    background: linear-gradient(to bottom, #ffffff, #e3f8ff);
+    text-align: center;
+}
+
+.footer-prompt-text {
+    font-size: 3.5rem;
+    font-weight: 400;
+    color: #222;
+    margin-bottom: 40px;
+}
+
+.contact-card-white {
+    background: #ffffff;
+    border-radius: 32px;
+    padding: 45px 60px;
+    display: inline-block;
+    text-align: left;
+    min-width: 460px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.04);
+    position: relative;
+}
+
+.contact-row-item {
+    display: flex;
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+}
+
+.contact-row-item:last-child {
+    margin-bottom: 0;
+}
+
+.contact-row-item .label {
+    width: 120px;
+    color: #777;
+}
+
+.contact-row-item .value {
+    color: #111;
+}
+
+.contact-row-item .value.link-style {
+    text-decoration: underline;
+    color: #000;
+}
+
+.floating-cloud-footer {
+    position: absolute;
+    bottom: -20px;
+    right: -40px;
+    font-size: 4rem;
+}
+
+/* ======================================================== */
+/* 2. BOOTH APP SYSTEM INTERFACE LAYOUT                     */
+/* ======================================================== */
+.workspace-main-container {
+    display: flex;
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* Left Sidebar: Rounded Card System */
+.control-sidebar-left {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 160px;
+    flex-shrink: 0;
+}
+
+.rounded-menu-action-card {
+    background: #ffffff;
+    border: none;
+    border-radius: 28px;
+    width: 145px;
+    height: 145px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rounded-menu-action-card:hover:not(.static-mode) {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.08);
+}
+
+.rounded-menu-action-card:active:not(.static-mode) {
+    transform: translateY(1px);
+}
+
+.action-card-label {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #444444;
+}
+
+/* PIXEL ART ICONS (CSS REPRODUCTION ACCORDING TO MOCKUP) */
+.pixel-art-icon {
+    width: 50px;
+    height: 50px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* Fallback Emojis rendering high-res pixel art equivalent */
+.pink-timer-icon::before { content: '⏱️'; font-size: 2.8rem; color: #ff66cc; }
+.pink-layout-icon::before { content: '🪟'; font-size: 2.8rem; }
+.pink-next-icon::before { content: '≫'; font-size: 2.8rem; color: #ff66cc; font-weight: bold; }
+.multicolored-wheel-icon::before { content: '🎨'; font-size: 2.8rem; }
+.pink-ribbon-frame-icon::before { content: '🖼️'; font-size: 2.8rem; }
+.purple-envelope-icon::before { content: '📩'; font-size: 2.8rem; }
+.blue-back-arrow-icon::before { content: '↩️'; font-size: 2.8rem; }
+
+/* Popover Element Floating Placement */
+.interactive-popover-anchor {
+    position: relative;
+}
+
+.floating-popover-box {
+    position: absolute;
+    left: 165px;
+    top: 0;
+    background: #ffffff;
+    border-radius: 28px;
+    padding: 22px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 500;
+    min-width: 150px;
+    animation: fadeIn 0.2s ease-out;
+}
+
+.popover-row-item {
+    background: transparent;
+    border: none;
+    padding: 10px 16px;
+    text-align: left;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #333;
+    cursor: pointer;
+    border-radius: 12px;
+    width: 100%;
+}
+
+.popover-row-item:hover, .popover-row-item.active-item {
+    background-color: #f5f5f5;
+    font-weight: bold;
+}
+
+/* Grid Layout Selector Thumbnail View Inside Popover */
+.layout-thumbnail-selection-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    width: 210px;
+}
+
+.layout-grid-cell-btn {
+    background: transparent;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 16px;
+}
+
+.layout-grid-cell-btn:hover, .layout-grid-cell-btn.active-item {
+    background: #eafde2;
+}
+
+.grid-indicator-box {
+    width: 55px;
+    height: 70px;
+    background: #ffffff;
+    border: 2px solid #ddd;
+    padding: 4px;
+    display: grid;
+    gap: 3px;
+}
+
+.layout-grid-cell-btn.active-item .grid-indicator-box {
+    border-color: #a0e080;
+}
+
+.grid-indicator-box div {
+    background-color: #39e314; /* Kotak Hijau Terang Sesuai Mockup */
+}
+
+.layout-2-blocks { grid-template-rows: repeat(2, 1fr); }
+.layout-3-blocks { grid-template-rows: repeat(3, 1fr); }
+.layout-4-blocks { grid-template-columns: repeat(2, 1fr); grid-template-rows: repeat(2, 1fr); }
+.layout-6-blocks { grid-template-columns: repeat(2, 1fr); grid-template-rows: repeat(3, 1fr); }
+
+.layout-grid-cell-btn span {
+    font-size: 0.85rem;
+    color: #444;
+}
+
+/* Camera & Preview Right Pane Workspace Area */
+.camera-live-workspace-right {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.app-branding-header-text {
+    font-size: 4rem;
+    font-weight: 400;
+    color: #333333;
+    margin-bottom: 25px;
+}
+
+.webcam-viewport-lens-box {
+    width: 720px;
+    height: 480px;
+    background-color: #ffdaeb; /* Warna Pink Dasar Sebelum Kamera On */
+    border-radius: 0px; /* SIKU SQUARISH SESUAI MAU USER */
+    overflow: hidden;
+    position: relative;
+    margin-bottom: 35px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.04);
+}
+
+#webcam-hardware-stream {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transform: scaleX(-1); /* MEMBUAT LIVE STREAM KAMERA MENJADI MIRROR (EFEK CERMIN) */
+    -webkit-transform: scaleX(-1); /* Kompatibilitas Safari/iOS */
+}
+
+.fallback-pink-curtain {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #ffdaeb;
+    z-index: 2;
+}
+
+#live-hud-countdown {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 7rem;
+    color: #ffffff;
+    background: rgba(0,0,0,0.35);
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    z-index: 10;
+}
+
+/* ======================================================== */
+/* 3. EDIT PAGE PANEL & KUSTOMISASI DEKORASI                */
+/* ======================================================== */
+.decoration-customizer-sidebar-left {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 620px;
+    flex-shrink: 0;
+}
+
+.customizer-horizontal-row-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.options-expanded-white-panel {
+    background: #ffffff;
+    border-radius: 28px;
+    padding: 22px;
+    flex-grow: 1;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.04);
+    min-height: 145px;
+    display: flex;
+    align-items: center;
+}
+
+/* Container 12 Lingkaran Warna */
+.matrix-12-colors-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 14px;
+    width: 100%;
+}
+
+.color-circle-element {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 3px solid transparent;
+    transition: transform 0.15s ease;
+}
+
+.color-circle-element:hover {
+    transform: scale(1.1);
+}
+
+.color-circle-element.selected-item {
+    border-color: #000000;
+}
+
+/* Container 10 Thumbnail Frame Desain Canva */
+.matrix-10-frames-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    width: 100%;
+}
+
+.frame-thumbnail-item {
+    height: 48px;
+    border-radius: 12px;
+    background-size: contain; /* Menggunakan 'contain' agar seluruh desain frame terlihat utuh di kotak kecil */
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+    border: 3px solid transparent;
+    transition: transform 0.15s ease;
+}
+
+.frame-thumbnail-item:hover {
+    transform: scale(1.05);
+}
+
+.frame-thumbnail-item.selected-item {
+    border-color: #9c27b0;
+}
+
+.bottom-action-trigger-row {
+    display: flex;
+    gap: 25px;
+}
+
+/* ======================================================== */
+/* STRICT PREVIEW STRIP: NO ROUNDED & NO WHITE BORDERLINE  */
+/* ======================================================== */
+.align-items-center { align-items: center; }
+.justify-content-center { justify-content: center; }
+
+/* Wadah Utama Foto Strip Luar: LOCK MUTLAK KOTAK SIKU */
+.canvas-photostrip-strict-box-frame {
+    position: relative;
+    width: 290px;
+    height: 580px;
+    padding: 0px; /* Diubah jadi 0 agar frame gambar kustom memenuhi layar penuh */
+    background-color: #bcd6f8; 
+    border-radius: 0px !important; 
+    overflow: hidden; /* Memotong semua foto yang mencoba meluber keluar */
+    box-shadow: 0 15px 45px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+/* Grid Stack Gambar Hasil Jepretan Kamera (Bisa digeser posisinya via padding jika frame kamu punya border bawaan) */
+.photostrip-photos-vertical-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Jarak antar foto di dalam frame */
+    width: 100%;
+    height: 100%;
+    padding: 20px 20px 60px 20px; /* Mengatur area foto agar pas di dalam frame (sesuaikan angka ini dengan desain framemu) */
+    box-sizing: border-box;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1; /* Foto berada di lapisan bawah */
+}
+
+.photostrip-photos-vertical-grid {
+    width: 100%;
+    height: 100%;
+    gap: 8px; /* Atur jarak antar foto jika diinginkan */
+}
+
+/* Layer Overlay Gambar Grafik Template Melayang (Kini dipindah ke ATAS foto) */
+.canvas-graphics-overlay-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; 
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    z-index: 10; /* Berada di atas foto untuk menutupi/membingkai foto */
+}
